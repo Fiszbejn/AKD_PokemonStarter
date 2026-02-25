@@ -133,6 +133,8 @@ fun PokemonOption(
             modifier = Modifier.size(40.dp),
             colorFilter = if (isSystemInDarkTheme() && !selected) ColorFilter.tint(Color.White) else null
         )
+
+        Text(pokemon.name, fontSize = 20.sp, fontWeight = FontWeight.SemiBold)
     }
 }
 
